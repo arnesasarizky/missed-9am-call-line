@@ -5,4 +5,4 @@ const entryText =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entryText);
-console.log(entryText);
+process.stdout.write(entryText + "\n");
